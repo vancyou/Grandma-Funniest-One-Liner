@@ -6,8 +6,8 @@ import os
 
 
 LINE = (
-    "Darling, I hid my bridge winnings in the flour tin. "
-    "Don't tell Grandpa — he's the reason it has a lock."
+    "Sweetheart, I don't need a hearing aid; "
+    "I just stopped listening to your grandfather in 1987."
 )
 
 
